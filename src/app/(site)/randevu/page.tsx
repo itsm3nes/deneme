@@ -7,7 +7,7 @@ import { clinic, whatsappLink } from "@/lib/clinic";
 export const metadata: Metadata = {
   title: "Randevu Al",
   description:
-    "Yalova Meva Ağız ve Diş Sağlığı Polikliniği'nden online randevu talebi oluşturun ya da 0226 813 33 77 numaralı telefondan bize ulaşın.",
+    "Meva Ağız ve Diş Sağlığı Polikliniği Yalova ve Karamürsel şubeleri için online randevu talebi oluşturun ya da bizi arayın: Yalova 0226 813 33 77 · Karamürsel 0262 502 16 41.",
   alternates: { canonical: "/randevu" },
 };
 

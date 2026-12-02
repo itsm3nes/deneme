@@ -5,7 +5,7 @@ import { treatments } from "@/lib/treatments";
 export const metadata: Metadata = {
   title: "Tedavilerimiz",
   description:
-    "İmplant, ortodonti, zirkonyum kaplama, gülüş tasarımı, kanal tedavisi, diş beyazlatma, çocuk diş hekimliği ve daha fazlası. Yalova Meva Diş Polikliniği tedavi listesi.",
+    "İmplant, ortodonti, zirkonyum kaplama, gülüş tasarımı, kanal tedavisi, diş beyazlatma, çocuk diş hekimliği ve daha fazlası. Meva Diş Yalova ve Karamürsel şubeleri tedavi listesi.",
   alternates: { canonical: "/tedaviler" },
 };
 

@@ -24,11 +24,11 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(clinic.siteUrl),
   title: {
-    default: `${clinic.name} | Yalova Diş Kliniği`,
+    default: `${clinic.name} | Yalova & Karamürsel Diş Kliniği`,
     template: `%s | ${clinic.shortName}`,
   },
   description:
-    "Yalova Meva Ağız ve Diş Sağlığı Polikliniği: implant, ortodonti, zirkonyum kaplama, gülüş tasarımı, kanal tedavisi ve çocuk diş hekimliği. Randevu için 0226 813 33 77.",
+    "Meva Ağız ve Diş Sağlığı Polikliniği, Yalova ve Karamürsel şubeleriyle: implant, ortodonti, zirkonyum kaplama, gülüş tasarımı, kanal tedavisi ve çocuk diş hekimliği. Yalova: 0226 813 33 77 · Karamürsel: 0262 502 16 41.",
   keywords: [
     "Yalova diş kliniği",
     "Yalova diş hekimi",
@@ -36,6 +36,10 @@ export const metadata: Metadata = {
     "Yalova implant",
     "Yalova ortodonti",
     "Yalova zirkonyum kaplama",
+    "Karamürsel diş kliniği",
+    "Karamürsel diş hekimi",
+    "Karamürsel implant",
+    "Karamürsel ortodonti",
     "ağız ve diş sağlığı polikliniği",
   ],
   authors: [{ name: clinic.name }],
@@ -44,15 +48,15 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     url: clinic.siteUrl,
     siteName: clinic.name,
-    title: `${clinic.name} | Yalova Diş Kliniği`,
+    title: `${clinic.name} | Yalova & Karamürsel Diş Kliniği`,
     description:
-      "Yalova'da implant, ortodonti, estetik diş hekimliği ve çocuk diş hekimliği. Modern cihazlar, sterilizasyon standartları, kişiye özel tedavi planı.",
+      "Yalova ve Karamürsel'de implant, ortodonti, estetik diş hekimliği ve çocuk diş hekimliği. Modern cihazlar, sterilizasyon standartları, kişiye özel tedavi planı.",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${clinic.name} | Yalova Diş Kliniği`,
+    title: `${clinic.name} | Yalova & Karamürsel Diş Kliniği`,
     description:
-      "Yalova'da ağız ve diş sağlığı hizmetleri. Randevu: 0226 813 33 77",
+      "Yalova ve Karamürsel'de ağız ve diş sağlığı hizmetleri. Yalova: 0226 813 33 77 · Karamürsel: 0262 502 16 41",
   },
   alternates: { canonical: "/" },
   // Taslak dağıtımlarda dizine eklenmeyi kapat (bkz. isDraftDeployment).

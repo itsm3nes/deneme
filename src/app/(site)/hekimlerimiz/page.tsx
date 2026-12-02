@@ -6,7 +6,7 @@ import { publicDoctors } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Hekimlerimiz",
   description:
-    "Yalova Meva Ağız ve Diş Sağlığı Polikliniği hekim kadrosu: implant cerrahisi, ortodonti, endodonti ve çocuk diş hekimliği.",
+    "Meva Ağız ve Diş Sağlığı Polikliniği (Yalova ve Karamürsel) hekim kadrosu: implant cerrahisi, ortodonti, endodonti ve çocuk diş hekimliği.",
   alternates: { canonical: "/hekimlerimiz" },
 };
 

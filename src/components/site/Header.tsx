@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { branches } from "@/lib/branches";
 import { clinic, mainNav, whatsappLink } from "@/lib/clinic";
 import { Icon } from "./Icons";
 import { Logo } from "./Logo";
@@ -37,28 +38,39 @@ export function Header() {
       <div className="hidden bg-brand-800 text-brand-100 lg:block">
         <div className="container-x flex h-10 items-center justify-between text-xs">
           <div className="flex items-center gap-6">
-            <a
-              className="flex items-center gap-2 transition-colors hover:text-white"
-              href={clinic.address.mapsUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Icon name="pin" className="size-3.5" />
-              {clinic.address.full}
-            </a>
-            <span className="flex items-center gap-2">
+            {branches.map((b) => (
+              <a
+                key={b.id}
+                className="flex items-center gap-2 transition-colors hover:text-white"
+                href={b.mapsUrl}
+                target="_blank"
+                rel="noreferrer"
+                title={`${b.street}, ${b.district} / ${b.city}`}
+              >
+                <Icon name="pin" className="size-3.5" />
+                <span>
+                  <span className="font-semibold text-white">{b.name}</span>{" "}
+                  · {b.street.split(" Mah.")[0]}
+                </span>
+              </a>
+            ))}
+            <span className="hidden items-center gap-2 2xl:flex">
               <Icon name="clock" className="size-3.5" />
               {clinic.hours.summary}
             </span>
           </div>
           <div className="flex items-center gap-4">
-            <a
-              className="flex items-center gap-2 font-semibold transition-colors hover:text-white"
-              href={clinic.phone.href}
-            >
-              <Icon name="phone" className="size-3.5" />
-              {clinic.phone.display}
-            </a>
+            {branches.map((b) => (
+              <a
+                key={b.id}
+                className="flex items-center gap-2 font-semibold transition-colors hover:text-white"
+                href={b.phone.href}
+                title={`${b.title}: ${b.phone.display}`}
+              >
+                <Icon name="phone" className="size-3.5" />
+                {b.phone.display}
+              </a>
+            ))}
             <span className="h-3 w-px bg-brand-600" />
             <a
               href={clinic.social.instagram}

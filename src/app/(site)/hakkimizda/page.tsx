@@ -14,7 +14,7 @@ import { pickPhotos } from "@/lib/gallery";
 export const metadata: Metadata = {
   title: "Hakkımızda",
   description:
-    "Yalova Meva Ağız ve Diş Sağlığı Polikliniği; modern cihazlar, sterilizasyon standartları ve alanında çalışan hekim kadrosuyla ağız ve diş sağlığı hizmeti sunar.",
+    "Yalova ve Karamürsel şubeleriyle Meva Ağız ve Diş Sağlığı Polikliniği; modern cihazlar, sterilizasyon standartları ve alanında çalışan hekim kadrosuyla ağız ve diş sağlığı hizmeti sunar.",
   alternates: { canonical: "/hakkimizda" },
 };
 
@@ -48,7 +48,7 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="Hakkımızda"
-        title="Yalova'da ağız ve diş sağlığında güvenilir adres"
+        title="Yalova ve Karamürsel'de ağız ve diş sağlığında güvenilir adres"
         description="Meva Ağız ve Diş Sağlığı Polikliniği; koruyucu diş hekimliğinden implant ve estetik uygulamalara kadar geniş bir hizmet yelpazesini tek çatı altında sunar."
         breadcrumbs={[{ label: "Hakkımızda" }]}
       />
@@ -58,8 +58,9 @@ export default function AboutPage() {
           <div className="prose-lite">
             <h2 className="text-2xl font-extrabold sm:text-3xl">Kliniğimiz</h2>
             <p className="mt-5">
-              Meva Ağız ve Diş Sağlığı Polikliniği, Yalova Bayraktepe&apos;de
-              hizmet veren özel bir ağız ve diş sağlığı kuruluşudur. Amacımız,
+              Meva Ağız ve Diş Sağlığı Polikliniği, Yalova Bayraktepe&apos;deki
+              merkezi ve Kocaeli Karamürsel&apos;deki şubesiyle hizmet veren
+              özel bir ağız ve diş sağlığı kuruluşudur. Amacımız,
               hastalarımızın tedavi sürecinde ne olacağını bilerek ilerlemesini
               sağlamak; teşhisten kontrol randevusuna kadar her adımı anlaşılır
               biçimde planlamaktır.

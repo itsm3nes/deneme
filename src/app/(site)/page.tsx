@@ -79,16 +79,16 @@ export default function HomePage() {
           <div className="animate-fade-up">
             <span className="chip">
               <Icon name="pin" className="size-3.5" />
-              Yalova · Bayraktepe
+              Yalova · Karamürsel
             </span>
             <h1 className="mt-5 text-4xl leading-[1.1] font-extrabold sm:text-5xl lg:text-[3.4rem]">
-              Yalova&apos;da{" "}
+              Yalova ve Karamürsel&apos;de{" "}
               <span className="text-gradient">güvenle gülümseyin</span>
             </h1>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-ink-500 sm:text-lg">
               Meva Ağız ve Diş Sağlığı Polikliniği&apos;nde implanttan
               ortodontiye, estetik diş hekimliğinden çocuk tedavilerine kadar
-              tüm ihtiyaçlarınız tek çatı altında karşılanır.
+              tüm ihtiyaçlarınız Yalova ve Karamürsel şubelerimizde karşılanır.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">

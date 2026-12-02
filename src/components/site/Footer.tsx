@@ -16,7 +16,7 @@ export function Footer() {
             <Logo />
           </div>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-brand-300">
-            Yalova&apos;da ağız ve diş sağlığı hizmetleri. Modern cihazlar,
+            Yalova ve Karamürsel&apos;de ağız ve diş sağlığı hizmetleri. Modern cihazlar,
             sterilizasyon standartları ve kişiye özel tedavi planlarıyla
             yanınızdayız.
           </p>
