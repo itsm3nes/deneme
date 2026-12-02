@@ -48,9 +48,7 @@ const yalova: Branch = {
   geo: { lat: clinic.address.geo.lat, lng: clinic.address.geo.lng },
   mapsUrl: clinic.address.mapsUrl,
   directionsUrl: clinic.address.directionsUrl,
-  embedUrl: embed(
-    "Meva Ağız ve Diş Sağlığı Polikliniği, Bayraktepe Mah. Şehit Ömer Faydalı Cad. No:77/A Yalova",
-  ),
+  embedUrl: embed("Meva Ağız ve Diş Sağlığı Polikliniği Yalova"),
   instagram: clinic.social.instagram,
 };
 
@@ -79,9 +77,7 @@ const karamursel: Branch = {
   directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
     KARAMURSEL_QUERY,
   )}&destination_place_id=${KARAMURSEL_PLACE_ID}`,
-  embedUrl: embed(
-    "Meva Ağız ve Diş Sağlığı Polikliniği, Eski İzmit Cd. No:56/A, 41500 Karamürsel/Kocaeli",
-  ),
+  embedUrl: embed(KARAMURSEL_QUERY),
   instagram: "https://www.instagram.com/mevadiskaramursel/",
 };
 
