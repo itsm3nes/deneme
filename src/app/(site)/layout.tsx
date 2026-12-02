@@ -1,6 +1,7 @@
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppFab } from "@/components/site/ui";
+import { branches } from "@/lib/branches";
 import { clinic } from "@/lib/clinic";
 
 /**
@@ -21,9 +22,9 @@ const SCHEMA_DAYS: Record<string, string> = {
 };
 
 /** Google için yapılandırılmış veri (yerel işletme / diş kliniği). */
-const jsonLd = {
-  "@context": "https://schema.org",
+const mainClinic = {
   "@type": "Dentist",
+  "@id": `${clinic.siteUrl}/#yalova`,
   name: clinic.name,
   url: clinic.siteUrl,
   telephone: clinic.phone.intl,
@@ -54,6 +55,42 @@ const jsonLd = {
   sameAs: [clinic.social.instagram, clinic.social.facebook],
   medicalSpecialty: "Dentistry",
   areaServed: { "@type": "City", name: clinic.address.city },
+};
+
+/** Ek şubeler: her biri Google'a ayrı bir yerel işletme olarak bildirilir. */
+const otherBranches = branches
+  .filter((b) => b.id !== "yalova")
+  .map((b) => ({
+    "@type": "Dentist",
+    "@id": `${clinic.siteUrl}/#${b.id}`,
+    name: `${clinic.name} – ${b.title}`,
+    url: `${clinic.siteUrl}/iletisim#subeler`,
+    telephone: b.phone.intl,
+    email: b.email,
+    image: `${clinic.siteUrl}/logo.svg`,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: b.street,
+      addressLocality: b.district,
+      addressRegion: b.city,
+      postalCode: b.postalCode,
+      addressCountry: "TR",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: b.geo.lat,
+      longitude: b.geo.lng,
+    },
+    hasMap: b.mapsUrl,
+    sameAs: b.instagram ? [b.instagram] : undefined,
+    medicalSpecialty: "Dentistry",
+    areaServed: { "@type": "City", name: b.district },
+    parentOrganization: { "@id": `${clinic.siteUrl}/#yalova` },
+  }));
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [mainClinic, ...otherBranches],
 };
 
 export default function SiteLayout({

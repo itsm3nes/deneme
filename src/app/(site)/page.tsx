@@ -176,11 +176,14 @@ export default function HomePage() {
           {[
             {
               icon: "pin" as const,
-              title: "Adresimiz",
-              lines: [clinic.address.street, `${clinic.address.district} / ${clinic.address.city}`],
-              href: clinic.address.mapsUrl,
-              cta: "Haritada aç",
-              external: true,
+              title: "Şubelerimiz",
+              lines: [
+                `Yalova · ${clinic.address.street}`,
+                "Karamürsel · 4 Temmuz Mah. M. Akif Ersoy Blv. No: 56/A",
+              ],
+              href: "/iletisim#subeler",
+              cta: "Konum ve yol tarifi",
+              external: false,
             },
             {
               icon: "phone" as const,

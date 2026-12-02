@@ -51,7 +51,7 @@ export const clinic = {
     process.env.NEXT_PUBLIC_SITE_URL ??
     (process.env.VERCEL_URL
       ? `https://${process.env.VERCEL_URL}`
-      : "https://mevadisyalova.com"),
+      : "https://www.mevadisklinikleri.net"),
 };
 
 /**

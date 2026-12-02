@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { clinic, mainNav } from "@/lib/clinic";
+import { branches } from "@/lib/branches";
 import { treatments } from "@/lib/treatments";
 import { Icon } from "./Icons";
 import { Logo } from "./Logo";
@@ -104,28 +105,31 @@ export function Footer() {
             İletişim
           </h2>
           <ul className="mt-4 space-y-4 text-sm">
-            <li className="flex gap-3">
-              <Icon name="pin" className="mt-0.5 size-4.5 shrink-0 text-aqua-400" />
-              <a
-                href={clinic.address.mapsUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="text-brand-300 transition-colors hover:text-white"
-              >
-                {clinic.address.street}
-                <br />
-                {clinic.address.district} / {clinic.address.city}
-              </a>
-            </li>
-            <li className="flex gap-3">
-              <Icon name="phone" className="mt-0.5 size-4.5 shrink-0 text-aqua-400" />
-              <a
-                href={clinic.phone.href}
-                className="font-semibold text-white transition-colors hover:text-aqua-300"
-              >
-                {clinic.phone.display}
-              </a>
-            </li>
+            {branches.map((b) => (
+              <li key={b.id} className="flex gap-3">
+                <Icon name="pin" className="mt-0.5 size-4.5 shrink-0 text-aqua-400" />
+                <span>
+                  <span className="block font-bold text-white">{b.title}</span>
+                  <a
+                    href={b.mapsUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="block text-brand-300 transition-colors hover:text-white"
+                  >
+                    {b.street}
+                    <br />
+                    {b.district} / {b.city}
+                  </a>
+                  <a
+                    href={b.phone.href}
+                    className="mt-1 inline-flex items-center gap-1.5 font-semibold text-white transition-colors hover:text-aqua-300"
+                  >
+                    <Icon name="phone" className="size-3.5 text-aqua-400" />
+                    {b.phone.display}
+                  </a>
+                </span>
+              </li>
+            ))}
             <li className="flex gap-3">
               <Icon name="mail" className="mt-0.5 size-4.5 shrink-0 text-aqua-400" />
               <a
@@ -137,7 +141,9 @@ export function Footer() {
             </li>
             <li className="flex gap-3">
               <Icon name="clock" className="mt-0.5 size-4.5 shrink-0 text-aqua-400" />
-              <span className="text-brand-300">{clinic.hours.summary}</span>
+              <span className="text-brand-300">
+                Yalova: {clinic.hours.summary}
+              </span>
             </li>
           </ul>
         </div>
