@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AppointmentForm } from "@/components/site/AppointmentForm";
+import { BranchesSection } from "@/components/site/Branches";
 import { Icon } from "@/components/site/Icons";
 import { LogoMark } from "@/components/site/Logo";
 import {
@@ -181,7 +182,7 @@ export default function HomePage() {
                 `Yalova · ${clinic.address.street}`,
                 "Karamürsel · 4 Temmuz Mah. M. Akif Ersoy Blv. No: 56/A",
               ],
-              href: "/iletisim#subeler",
+              href: "#subeler",
               cta: "Konum ve yol tarifi",
               external: false,
             },
@@ -432,6 +433,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ---------------- Şubeler ---------------- */}
+      <BranchesSection className="section" />
 
       {/* ---------------- Blog ---------------- */}
       <section className="section bg-ink-50/70">
